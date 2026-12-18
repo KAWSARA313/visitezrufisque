@@ -1687,33 +1687,21 @@ To learn more about this, check out our article “<span style="text-decoration:
 
 
 <!-- APERCU_VISITE_START -->
-<section id="apercu-visite" aria-label="La flamme au RIO" style="max-width:1120px;margin:32px auto;padding:0 16px;font-family:inherit;">
-  <div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px;">
+<section id="apercu-visite" aria-label="La flamme au RIO" style="position:relative;z-index:50;display:block;clear:both;max-width:1120px;margin:48px auto;padding:0 16px;font-family:inherit;">
+  <div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:18px;">
     <h2 style="margin:0;font-size:1.6rem;line-height:1.25;">La flamme au RIO</h2>
     <p style="margin:0;opacity:0.8;font-size:0.95rem;">Aperçu complet, sans recadrage.</p>
   </div>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;align-items:start;">
     <figure style="margin:0;border-radius:12px;overflow:hidden;border:1px solid rgba(0,0,0,0.12);background:#111;">
-      <img src="/assets/dakar-2026/IMG-20261125-WA0018_3.jpg" alt="La flamme au RIO — vue 1" loading="lazy" style="display:block;width:100%;max-height:520px;height:auto;object-fit:contain;margin:0 auto;" />
+      <img src="/assets/dakar-2026/IMG-20261125-WA0018_3.jpg" alt="La flamme au RIO — vue 1" loading="eager" style="display:block;width:100%;max-height:520px;height:auto;object-fit:contain;margin:0 auto;" />
       <figcaption style="padding:12px 14px;font-size:0.92rem;background:#fff;color:#111;">Vue 1 — Espace et agencement</figcaption>
     </figure>
     <figure style="margin:0;border-radius:12px;overflow:hidden;border:1px solid rgba(0,0,0,0.12);background:#111;">
-      <img src="/assets/dakar-2026/IMG-20261125-WA0019_3.jpg" alt="La flamme au RIO — vue 2" loading="lazy" style="display:block;width:100%;max-height:520px;height:auto;object-fit:contain;margin:0 auto;" />
+      <img src="/assets/dakar-2026/IMG-20261125-WA0019_3.jpg" alt="La flamme au RIO — vue 2" loading="eager" style="display:block;width:100%;max-height:520px;height:auto;object-fit:contain;margin:0 auto;" />
       <figcaption style="padding:12px 14px;font-size:0.92rem;background:#fff;color:#111;">Vue 2 — Détails et ambiance</figcaption>
     </figure>
   </div>
 </section>
-<script>
-(() => {
-  const sec = document.getElementById("apercu-visite");
-  if (!sec) return;
-  const cta = Array.from(document.querySelectorAll("a,button,[role="button"]"))
-    .find(el => /r[eé]servez votre visite/i.test(el.textContent || ""));
-  const anchor = cta ? (cta.closest("section,[data-testid="richTextElement"],div[id^="comp-"]") || cta) : null;
-  if (anchor && anchor.parentNode) {
-    anchor.parentNode.insertBefore(sec, anchor.nextSibling);
-  }
-})();
-</script>
 <!-- APERCU_VISITE_END -->
 </body></html>
